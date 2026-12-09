@@ -22,6 +22,8 @@ M.detectors = {}
 
 local vim_autochdir
 
+local uri_to_fname = vim.uri and vim.uri.to_fname or vim.uri_to_fname
+
 local function notify(msg, level)
   require("astrocore").notify(msg, level or vim.log.levels.INFO, { title = "AstroNvim Rooter" })
 end
@@ -48,7 +50,7 @@ function M.detectors.lsp(config)
         if client.root_dir then table.insert(roots, client.root_dir) end
         local workspace_folders = client.workspace_folders or (client.config and client.config.workspace_folders) or {}
         for _, ws in pairs(workspace_folders) do
-          table.insert(roots, vim.uri_to_fname(ws.uri))
+          table.insert(roots, uri_to_fname(ws.uri))
         end
       end
     end
