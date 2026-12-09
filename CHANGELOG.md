@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.1](https://github.com/AstroNvim/astrocore/compare/v4.0.0...v4.0.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **rooter:** remove usage of deprecated `uri_to_fname` in neovim v0.13 ([6d95678](https://github.com/AstroNvim/astrocore/commit/6d956780845d6d9febaff8b02d2e549fbcfa6895))
+
 ## [4.0.0](https://github.com/AstroNvim/astrocore/compare/v3.1.2...v4.0.0) (2026-11-25)
 
 
