@@ -22,6 +22,7 @@ M.detectors = {}
 
 local vim_autochdir
 
+-- TODO: drop fallback when dropping support for Neovim 0.12
 local uri_to_fname = vim.uri and vim.uri.to_fname or vim.uri_to_fname
 
 local function notify(msg, level)
