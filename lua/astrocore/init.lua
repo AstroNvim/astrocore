@@ -629,9 +629,9 @@ function M.setup(opts)
     if funcs then
       local ns = vim.api.nvim_create_namespace(namespace)
       on_key_namespaces[namespace] = ns
-      vim.on_key(function(key)
+      vim.on_key(function(...)
         for _, func in ipairs(funcs) do
-          func(key)
+          func(...)
         end
       end, ns)
     end
