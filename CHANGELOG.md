@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.2](https://github.com/AstroNvim/astrocore/compare/v4.0.1...v4.0.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* support all of the arguments of `vim.on_key` ([6e44909](https://github.com/AstroNvim/astrocore/commit/6e44909ff5dce8571795578c33b8255d7d5f690d))
+
 ## [4.0.1](https://github.com/AstroNvim/astrocore/compare/v4.0.0...v4.0.1) (2026-12-09)
 
 
