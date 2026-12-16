@@ -630,9 +630,12 @@ function M.setup(opts)
       local ns = vim.api.nvim_create_namespace(namespace)
       on_key_namespaces[namespace] = ns
       vim.on_key(function(...)
+        local res
         for _, func in ipairs(funcs) do
-          func(...)
+          local ret = func(...)
+          if ret and (not res or res == "") then res = ret end
         end
+        return res
       end, ns)
     end
   end

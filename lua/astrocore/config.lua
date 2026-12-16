@@ -322,7 +322,7 @@
 ---  },
 ---},
 ---```
----@field on_keys table<string,fun(key:string,typed:string):string?[]|false>?
+---@field on_keys table<string,(fun(key:string,typed:string):string?)[]|false>?
 ---Configuration of `vim` options (`vim.<first_key>.<second_key> = value`)
 ---The first key into the table is the type of option and the second key is the setting
 ---Example:
