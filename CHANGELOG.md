@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.3](https://github.com/AstroNvim/astrocore/compare/v4.0.2...v4.0.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* properly handle return values in `vim.on_key` functions ([7304011](https://github.com/AstroNvim/astrocore/commit/7304011e5b43e30f896611f58cee7aad33ae072c))
+
 ## [4.0.2](https://github.com/AstroNvim/astrocore/compare/v4.0.1...v4.0.2) (2026-12-15)
 
 
